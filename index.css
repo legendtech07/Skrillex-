@@ -1,0 +1,30 @@
+:root{
+  --purple:#6a00f4;
+  --bg:#0b0214;
+  --card:#1b0b2f;
+  --accent:#b88cff;
+  --text:#efeef9;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial;background:linear-gradient(180deg,#08010b,#150427);color:var(--text)}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:14px 24px;background:rgba(255,255,255,0.02)}
+.logo{font-weight:700;color:var(--accent);font-size:20px}
+.topbar nav button{margin-left:8px;padding:8px 12px;border-radius:8px;border:none;background:transparent;color:var(--text);cursor:pointer}
+.topbar nav .danger{background:transparent;border:1px solid rgba(255,255,255,0.05);padding:8px 12px;border-radius:8px}
+.dashboard{display:grid;grid-template-columns:1fr 320px;gap:18px;padding:22px;max-width:1100px;margin:20px auto}
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+.profile h2{margin:0 0 6px 0}
+.balance{font-size:28px;margin:6px 0;font-weight:700;color:var(--accent)}
+.currency-row{margin-top:8px;display:flex;gap:8px;align-items:center}
+.recent ul{list-style:none;padding:0;margin:8px 0}
+.recent li{padding:8px;border-radius:8px;background:rgba(255,255,255,0.01);margin-bottom:8px;display:flex;justify-content:space-between}
+.quick .actions{display:flex;gap:8px}
+.quick button{flex:1;padding:10px;border-radius:10px;border:none;background:linear-gradient(90deg,var(--purple),#9b3fff);color:white;cursor:pointer}
+.muted{color:rgba(255,255,255,0.6)}
+a#view-all{display:inline-block;margin-top:8px;color:var(--accent)}
+.loader{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.35);z-index:9999}
+.spinner{width:56px;height:56px;border-radius:50%;border:6px solid rgba(255,255,255,0.08);border-top-color:var(--accent);animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (max-width:880px){
+  .dashboard{grid-template-columns:1fr; padding:12px}
+}

@@ -1,0 +1,13 @@
+:root{--purple:#6a00f4;--accent:#b88cff;--text:#efeef9}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,Roboto,Arial;background:linear-gradient(180deg,#0b0214,#150427);color:var(--text)}
+.topbar{display:flex;justify-content:space-between;padding:12px 20px;align-items:center;background:rgba(255,255,255,0.02)}
+.card{max-width:720px;margin:26px auto;padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);background:rgba(255,255,255,0.02)}
+.tabs{display:flex;gap:8px;margin:12px 0}
+.tabs button{padding:8px 12px;border-radius:8px;border:none;background:transparent;color:var(--text);cursor:pointer}
+.tabs button.active{background:var(--purple)}
+input{width:100%;padding:10px;margin:8px 0;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--text)}
+.primary{width:100%;padding:12px;border-radius:10px;border:none;background:linear-gradient(90deg,var(--purple),#9b3fff);color:white;cursor:pointer;margin-top:10px}
+.loader{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.35);z-index:9999}
+.spinner{width:56px;height:56px;border-radius:50%;border:6px solid rgba(255,255,255,0.08);border-top-color:var(--accent);animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}

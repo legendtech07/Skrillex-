@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Skrillex — Dashboard</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="logo">Skrillex</div>
+    <nav>
+      <button id="btn-trans">Transaction</button>
+      <button id="btn-history">History</button>
+      <button id="btn-logout" class="danger">Log out</button>
+    </nav>
+  </header>
+
+  <main class="dashboard">
+    <section class="profile card">
+      <h2 id="display-name">Hello, User</h2>
+      <p class="muted">Tier: <strong id="display-tier">Basic</strong></p>
+      <p class="balance" id="display-balance">0</p>
+
+      <div class="currency-row">
+        <label for="currency-select">Currency:</label>
+        <select id="currency-select"></select>
+      </div>
+    </section>
+
+    <section class="recent card">
+      <h3>Recent transactions</h3>
+      <ul id="recent-list"></ul>
+      <a id="view-all" href="history.html">View Full History</a>
+    </section>
+
+    <section class="quick card">
+      <h3>Quick actions</h3>
+      <div class="actions">
+        <button id="quick-deposit">Deposit</button>
+        <button id="quick-withdraw">Withdraw</button>
+        <button id="quick-transfer">Transfer</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="utils.js"></script>
+  <script src="index.js"></script>
+</body>
+</html>

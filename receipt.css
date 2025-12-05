@@ -1,0 +1,8 @@
+:root{--purple:#6a00f4;--accent:#b88cff;--text:#111}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,Roboto,Arial;background:#f7f6fb;color:var(--text);display:flex;align-items:center;justify-content:center;padding:32px}
+.card{background:white;padding:18px;border-radius:10px;box-shadow:0 12px 30px rgba(0,0,0,0.08);width:720px}
+h2{color:var(--purple)}
+#receipt-content{margin-top:8px}
+button, a{padding:8px 12px;border-radius:8px;border:none;background:linear-gradient(90deg,var(--purple),#9b3fff);color:white;text-decoration:none;margin-right:8px}
+a{display:inline-block;background:transparent;color:var(--purple);border:1px solid rgba(106,0,244,0.1);padding:8px 12px}

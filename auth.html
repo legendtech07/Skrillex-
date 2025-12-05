@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Skrillex — Sign in</title>
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+
+  <main class="auth-container">
+    <div class="card">
+      <h1 class="brand">Skrillex</h1>
+
+      <div class="tabs">
+        <button id="tab-login" class="active">Login</button>
+        <button id="tab-create">Create Account</button>
+      </div>
+
+      <section id="login-form">
+        <input id="login-email" placeholder="Email" type="email" />
+        <input id="login-password" placeholder="Password" type="password" />
+        <label class="remember"><input id="remember" type="checkbox" /> Keep me logged in</label>
+        <button id="btn-login" class="primary">Log In</button>
+      </section>
+
+      <section id="create-form" hidden>
+        <input id="create-name" placeholder="Your full name" type="text" />
+        <input id="create-email" placeholder="Email" type="email" />
+        <select id="create-currency">
+          <option value="NGN">Naira (NGN)</option>
+          <option value="USD">US Dollar (USD)</option>
+          <option value="EUR">Euro (EUR)</option>
+          <option value="GBP">Pound (GBP)</option>
+        </select>
+        <input id="create-password" placeholder="Password" type="password" />
+        <input id="create-password-2" placeholder="Confirm password" type="password" />
+        <button id="btn-create" class="primary">Create Account</button>
+      </section>
+
+      <p class="small muted">Accounts are stored locally on your device. For demo/test use only.</p>
+    </div>
+  </main>
+
+  <script src="utils.js"></script>
+  <script src="auth.js"></script>
+</body>
+</html>

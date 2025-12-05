@@ -1,0 +1,55 @@
+:root{
+  --purple:#6a00f4;
+  --bg:#120216;
+  --card:#1b0b2f;
+  --accent:#b88cff;
+  --text:#efeef9;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Inter,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;
+  background: linear-gradient(180deg,#0b0214 0%, #1b0626 100%);
+  color:var(--text);
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+}
+.auth-container{width:100%;max-width:420px}
+.card{
+  background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+  border:1px solid rgba(255,255,255,0.04);
+  padding:26px;
+  border-radius:12px;
+  box-shadow:0 6px 30px rgba(0,0,0,0.6);
+}
+.brand{
+  margin:0;
+  color:var(--accent);
+  font-size:34px;
+  letter-spacing:1px;
+  text-align:center;
+}
+.tabs{display:flex;gap:8px;margin:14px 0;justify-content:center}
+.tabs button{
+  background:transparent;border:1px solid rgba(255,255,255,0.06);padding:8px 14px;border-radius:8px;color:var(--text);
+  cursor:pointer;
+}
+.tabs button.active{background:var(--purple);border-color:var(--purple);box-shadow:0 6px 20px rgba(106,0,244,0.16)}
+input, select{
+  width:100%;padding:12px;margin:8px 0;border-radius:8px;border:1px solid rgba(255,255,255,0.06);
+  background:transparent;color:var(--text);
+}
+button.primary{
+  width:100%;padding:12px;margin-top:10px;border-radius:10px;border:none;background:linear-gradient(90deg,var(--purple),#9b3fff);color:white;font-weight:600;cursor:pointer;
+}
+.small{font-size:13px;margin-top:12px;text-align:center}
+.muted{color:rgba(255,255,255,0.6)}
+.remember{display:block;margin-top:6px;font-size:14px}
+.loader{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.35);z-index:9999}
+.spinner{
+  width:56px;height:56px;border-radius:50%;border:6px solid rgba(255,255,255,0.08);border-top-color:var(--accent);animation:spin 1s linear infinite;
+}
+@keyframes spin{to{transform:rotate(360deg)}}
